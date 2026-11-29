@@ -1,27 +1,10 @@
-## 안녕하세요, iOS 개발자 Suni입니다 👋
+<p>
+<a href="https://github.com/jiu-jitsu-org">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" width="100%" alt="만들고, 출시하고, 운영합니다. iOS에서 시작해 웹·서버까지, AI와 함께 만드는 개발자. Now: OSS, 주짓수 퍼플벨트인 제 취미를 일에 녹인 앱(5인 팀, PM·iOS·Web·Server). How I work: 이슈 검토, 계획, 개발, 리뷰 에이전트, 빌드·린트, 기기 확인·머지. 고위험 변경은 계획과 머지를 직접 승인. 검증: 서버는 테스트, 앱과 웹은 빌드와 리뷰 에이전트, 고위험은 기기에서 직접. 지금까지 OSS 본인 PR 웹 167, 서버 56, iOS 125 (2026-11)">
+</picture>
+</a>
+</p>
 
-앱을 만들고, 출시하고, 운영합니다.  
-AI와 일하는 방식을 직접 설계해서, 요즘은 iOS를 넘어 기획부터 웹·서버까지 만들고 있습니다.
-
-### 🔨 지금 만들고 있는 것
-
-**[OSS · 주짓수 커뮤니티 앱](https://github.com/jiu-jitsu-org)** — 5인 팀 사이드 프로젝트  
-PM · iOS · 웹을 맡고, 신기능은 서버까지 직접 개발합니다.  
-`SwiftUI` `TCA` `Tuist` · `Next.js` `React` · `Spring Boot`
-
-### 🤖 AI와 일하는 방식
-
-- **기획** — 인터뷰·회의 기록을 AI와 정리해 제안서와 주간 아젠다를 만들고, 팀 결정으로 이어 갑니다.
-- **개발** — 이슈 검토 → 계획 → 개발 → 리뷰 → 동작 확인으로 나눈 플로우를 Claude Code로 만들어 iOS·웹·서버에 씁니다. 리뷰는 별도 AI 리뷰어가, 계획 승인과 푸시 전 확인은 제가 합니다.
-- **검증·학습** — AI 결과는 초안으로 보고, 낯설거나 이상한 부분은 다시 확인합니다. 몰랐던 건 따로 공부합니다.
-- **팀** — 팀원과 AI가 같은 기준으로 일하도록 협업 규칙과 프롬프트 가이드를 문서로 만들어 공유합니다.
-
-### 📱 출시한 앱
-
-| 앱 | 역할 | 기술 | 링크 |
-| --- | --- | --- | --- |
-| **PopPop Seoul** · 서울 스탬프 챌린지 | 5인 팀 PM · iOS 개발 | SwiftUI · TCA · Tuist | [코드](https://github.com/SeoulMate-Org/PopPopSeoul-iOS) |
-| **문덕이** · 문화생활 기록 | iOS 1인 개발 · 운영 | UIKit · MVP · Realm | [App Store](https://apps.apple.com/kr/app/id6502997117) · [코드](https://github.com/Moon-Duck-Org/MoonDuckFE-iOS) |
-| **ToDoRim** · 할 일 관리 | 1인 기획 · 개발 · 운영 | UIKit · Realm · StoreKit | [App Store](https://apps.apple.com/kr/app/id1483006749) · [코드](https://github.com/SuniDev/ToDoRim) |
-
-✍️ [기술 블로그](https://sunidev.tistory.com/)
+<sub>이전 사이드 프로젝트 · [ToDoRim](https://github.com/SuniDev/ToDoRim) · [문덕이](https://github.com/Moon-Duck-Org/MoonDuckFE-iOS) · [PopPop Seoul](https://github.com/SeoulMate-Org/PopPopSeoul-iOS) · [블로그](https://sunidev.tistory.com/)</sub>
